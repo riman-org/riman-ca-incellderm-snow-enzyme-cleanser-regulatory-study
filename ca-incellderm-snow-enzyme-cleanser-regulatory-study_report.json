@@ -861,5 +861,9 @@
       ],
       "conclusion": "L'évaluation empirique du INCELLDERM Snow Enzyme Cleanser EX au Canada souligne une dichotomie entre l'efficacité fonctionnelle et la confiance réglementaire. Bien que la formulation réponde avec succès aux besoins d'hydratation dans les climats froids et secs (Top-2-Box 96.5% pour la Glycérine), elle ne satisfait pas pleinement les consommateurs cherchant une validation transparente des ingrédients brevetés comme le Propolis Biosome-Pro. Le Net Promoter Score négatif (-9.5) n'est pas un reflet de l'échec du produit mais plutôt un déficit de communication concernant les tests de sécurité et l'atténuation des allergies. En améliorant la clarté de l'INCI descendant, en exploitant les rapports de laboratoire tiers pour la crédibilité B2B et en adaptant la messagerie aux besoins spécifiques de microclimat, RIMAN peut transformer la conformité réglementaire en avantage concurrentiel, élevant ainsi la valeur de marque sur le marché canadien des soins de la peau."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
